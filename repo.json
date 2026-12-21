@@ -19,16 +19,16 @@
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/cupid940322/cloudtunes/main/icon.png",
       "tintColor": "#5DCAA5",
       "category": "utilities",
-      "size": 4408645,
+      "size": 4408649,
       "versions": [
         {
-          "version": "1.121",
-          "date": "2026-12-20T15:30:15Z",
-          "downloadURL": "https://gh-proxy.com/https://github.com/cupid940322/cloudtunes/releases/download/app-latest/CloudTunes-1.121-190.ipa",
-          "size": 4408645,
+          "version": "1.122",
+          "date": "2026-12-21T19:58:34Z",
+          "downloadURL": "https://gh-proxy.com/https://github.com/cupid940322/cloudtunes/releases/download/app-latest/CloudTunes-1.122-191.ipa",
+          "size": 4408649,
           "minOSVersion": "16.0",
-          "localizedDescription": "版本 1.121（构建 190），由 CI 自动发布。",
-          "buildVersion": "190"
+          "localizedDescription": "版本 1.122（构建 191），由 CI 自动发布。",
+          "buildVersion": "191"
         }
       ]
     }
